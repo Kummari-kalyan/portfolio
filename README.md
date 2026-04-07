@@ -3,7 +3,7 @@
 Personal portfolio of K. Kalyan, MCA Graduate 2025 | Python & AI Developer | Hyderabad
 
 ## Live Site
-🔗 [View Portfolio](https://kalyan0104.github.io/portfolio)
+🔗 [https://kummari-kalyan.github.io/portfolio/index.html)
 
 ## About
 This portfolio showcases my projects, skills, and experience as a Python and AI developer.
@@ -21,6 +21,6 @@ This portfolio showcases my projects, skills, and experience as a Python and AI 
 Just open `index.html` in any browser. No installation needed.
 
 ## Contact
-- Email: kummarikalyan1234@gmail.com
+- Email: kummarikalyan0104@gmail.com
 - GitHub: github.com/kummari-kalyan
 - LinkedIn:linkedin.com/in/kummari-kalyan/
