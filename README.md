@@ -13,7 +13,7 @@ This portfolio showcases my projects, skills, and experience as a Python and AI 
 - **Local RAG Chatbot** — Private on-device AI chatbot using Ollama, LangChain, and ChromaDB
 
 ## Tech Stack
-- Pure HTML, CSS, JavaScript — no frameworks
+- HTML, CSS, JavaScript (Frontend Development)
 - Google Fonts (Syne + DM Sans)
 - Deployed via GitHub Pages (free)
 
@@ -22,5 +22,5 @@ Just open `index.html` in any browser. No installation needed.
 
 ## Contact
 - Email: kummarikalyan1234@gmail.com
-- GitHub: github.com/Kalyan0104
-- LinkedIn: linkedin.com/in/k-kalyan
+- GitHub: github.com/kummari-kalyan
+- LinkedIn:linkedin.com/in/kummari-kalyan/
